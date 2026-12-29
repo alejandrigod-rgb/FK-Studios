@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Froku Studios</title>
+<meta name="description" content="Los juegos de Froku Studios para Windows: Vine Knight, Lithio, Lost Company, Véspera y más.">
+<meta name="theme-color" content="#101a33">
+<link rel="icon" type="image/svg+xml" href="img/icono.svg">
+<meta property="og:title" content="Froku Studios">
+<meta property="og:description" content="Juegos raros, oscuros y con carácter para Windows.">
+<meta property="og:type" content="website">
+<!--OG-->
+<link rel="preload" as="image" href="img/vine-knight-fondo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="ambiente" aria-hidden="true"></div>
+<header class="barra">
+  <a class="marca" href="#/"><img src="img/logo.svg" alt="" width="40" height="40">Froku Studios</a>
+  <nav><a href="#/juegos">Juegos</a><a href="#/descargas">Descargas</a><a class="ancho" href="#/mundos">Mundos</a><a class="ancho" href="#/estudio">Estudio</a><a class="ancho" href="#/comentarios">Comentarios</a></nav>
+</header>
+<main id="inicio">
+  <section class="heroe" aria-label="Juegos destacados">
+    <div class="escena" id="escena"></div>
+    <div class="motas" id="motas" aria-hidden="true"></div>
+    <div class="cartel" id="cartel"></div>
+    <div class="lista" id="lista"></div>
+  </section>
+  <section class="catalogo" id="juegos">
+    <div class="cab"><h2>Todos los juegos</h2><p>Siete juegos muy distintos y, casi siempre, de noche.</p></div>
+    <div class="rejilla" id="rejilla"></div>
+  </section>
+  <section class="cinta" aria-label="Capturas de los juegos"><div id="cinta"></div></section>
+  <section class="nuevo" id="novedades"><h2>Lo último</h2><div class="noticias" id="noticias"></div></section>
+  <section class="ganas" aria-label="Elige según lo que te apetece">
+    <div><h2>Hoy quiero…</h2><div class="opciones" id="opciones"></div></div>
+    <div class="premio" id="premio" aria-live="polite"></div>
+  </section>
+  <section class="mundos" id="mundos"></section>
+  <section class="glirbi" id="glirbi">
+    <img class="glirbi-escena" src="img/glirbi.jpg" alt="Glirbi, mitad cocodrilo y mitad sandía, grita ¡Glirbi glirbá! bajo el letrero de Glirbi Games" loading="lazy" decoding="async">
+    <div class="glirbi-texto">
+      <div><p class="firma"><img src="img/logo.svg" alt="" width="64" height="64">Froku Studios <span>×</span> Glirbi Games</p>
+      <h2 class="ap">Una rana cansada y un cocodrilo sandía.</h2></div>
+      <div class="ap"><p>Glirbi es sandía por fuera, cocodrilo por dentro y negocio por todas partes. Froku es una rana que preferiría estar en su charca. Juntos firman Vine Knight.</p>
+      <p>Glirbi no se quedó en los créditos: dentro del juego lleva una tienda, tiene sus propias oficinas con programador incluido y una recreativa en la que casi nadie pasa de cuarenta puntos.</p>
+      <blockquote>«Casi todo lo hicieron los de Glirbi Games. Yo puse la charca.»<cite>Froku, escondido en algún lugar de Vine Knight</cite></blockquote>
+      <a class="boton" href="#/juego/vine-knight">Ver Vine Knight</a></div>
+    </div>
+  </section>
+  <section class="descargas" id="descargas"><h2>Descargas</h2><p class="intro">Baja el archivo, haz doble clic y juega: no hay nada que instalar. Véspera también está para Android y en una versión ligera que cabe en un mensaje de Discord.</p><div id="tabla"></div></section>
+  <section class="estudio" id="estudio">
+    <button class="rana" id="rana" aria-label="Hacer croar a la rana"></button>
+    <div>
+      <h2>La rana no se impresiona fácil.</h2>
+      <p>Froku Studios hace juegos raros, oscuros y con carácter. Terror, guerra, píxeles o muñecos de trapo: cada uno tiene su propio mundo, y varios se cruzan entre sí.</p>
+      <p>El arte, la música y los sonidos de la mayoría de los juegos se generan con código: cada golpe, cada farol y cada croar se escribe, no se descarga.</p>
+      <p>Froku sale en la presentación de cada juego y casi nunca se repite: ha sido presidente, caballero y huésped de una bodega. Lo único que no cambia es la cara.</p>
+      <h3>Tres manías de la casa</h3>
+      <ul><li><b>El mundo responde.</b> Si golpeas algo, se nota: se agrieta, se cae o te lo recuerdan más tarde.</li><li><b>No te lo contamos todo.</b> Preferimos que lo encuentres tú, aunque tardes.</li><li><b>Cada juego suena distinto.</b> Música propia por lugar, desde cabaret de contrabajo hasta el zumbido de un fluorescente.</li></ul>
+    </div>
+    <div class="ranas">
+      <figure class="ap" style="--n:0"><img src="img/rana-lost-company.jpg" alt="Rana con traje y gafas de sol en una calle en guerra" loading="lazy" decoding="async"><figcaption><b>El presidente</b>Lost Company</figcaption></figure>
+      <figure class="ap" style="--n:1"><img src="img/rana-vespera.jpg" alt="Rana con armadura frente a un dragón" loading="lazy" decoding="async"><figcaption><b>El caballero</b>Véspera</figcaption></figure>
+      <figure class="ap" style="--n:2"><img src="img/rana-lithio.jpg" alt="Rana sonriente sentada en una bodega con velas" loading="lazy" decoding="async"><figcaption><b>La de la bodega</b>Lithio</figcaption></figure>
+      <figure class="ap" style="--n:3"><img src="img/rana-closing-time.jpg" alt="Boceto de la rana aburrida en blanco y negro" loading="lazy" decoding="async"><figcaption><b>La de siempre</b>Closing Time</figcaption></figure>
+    </div>
+  </section>
+  <section class="taller" id="taller">
+    <h2>En el taller</h2>
+    <div class="obras">
+      <article class="ap"><img src="img/behind-fables.jpg" alt="Menú de Behind Fables con un bosque y una ciudad al fondo" loading="lazy" decoding="async"><h3>Behind Fables</h3><p>Cuatro fábulas en un mismo mundo, contadas en 3D. El primer capítulo, The Black Duck, ya se puede jugar; los otros tres están en preparación.</p></article>
+      <article class="ap" style="--n:1"><img src="img/fuga-2-taller.jpg" alt="Paseo marítimo con palmeras y una noria al atardecer" loading="lazy" decoding="async"><h3>FUGA II</h3><p>De la isla a la gran ciudad: Lourient, 2014. Todo en 3D, con gente nueva y problemas más grandes. Esta captura es del desarrollo.</p></article>
+    </div>
+  </section>
+  <section class="comentarios" id="comentarios">
+    <div><h2>Comentarios</h2><p class="intro">Cuéntanos qué te gustó, qué se rompió o a qué jefe odias. Se publican con tu cuenta de GitHub.</p>
+      <form id="escribir"><label for="c-juego">Juego</label><select id="c-juego"></select><label for="c-texto">Tu comentario</label><textarea id="c-texto" rows="5" maxlength="1500" required></textarea><button class="boton">Continuar en GitHub</button><p id="c-aviso" role="status"></p></form></div>
+    <div id="muro" aria-live="polite"></div>
+  </section>
+  <section class="dudas" id="dudas">
+    <h2>Preguntas</h2>
+    <div>
+      <details><summary>¿Qué necesito para jugar?</summary><p>Un ordenador con Windows. Cada descarga pesa menos de 100 MB y los juegos funcionan sin internet.</p></details>
+      <details><summary>¿Hay que instalar algo?</summary><p>No. La versión portable se abre con doble clic y ya está.</p></details>
+      <details><summary>Windows me muestra un aviso al abrir el juego. ¿Es normal?</summary><p>Sí. Nuestros ejecutables no llevan firma digital, así que Windows avisa la primera vez. Descárgalos siempre desde los enlaces de esta página.</p></details>
+      <details><summary>¿Hay versión para celular?</summary><p>Véspera tiene versión para Android con controles táctiles. Bájala desde el celular y permite instalar la aplicación cuando te lo pida. Los demás son solo para Windows.</p></details>
+      <details><summary>¿Puedo jugar con mando?</summary><p>Lithio y Vine Knight lo admiten. En los demás, lo más cómodo es teclado y ratón.</p></details>
+      <details><summary>¿Los juegos están terminados?</summary><p>No todos. En la ficha de cada juego verás su versión; los que empiezan por 0 siguen en desarrollo y pueden cambiar bastante.</p></details>
+      <details><summary>¿Tengo que jugarlos en orden?</summary><p>No. Algunos comparten mundo y se guiñan el ojo, pero cada historia se entiende sola.</p></details>
+    </div>
+  </section>
+</main>
+<main id="ficha" hidden tabindex="-1"></main>
+<footer><div class="pie-marca"><img src="img/logo.svg" alt="" width="56" height="56" loading="lazy"><p><b>Froku Studios</b><br>Juegos para Windows</p></div><nav id="pie" aria-label="Juegos"></nav><p>© 2026 Froku Studios.<br>Vine Knight es un juego de Glirbi Games con Froku Studios.</p></footer>
+<dialog id="visor"><button aria-label="Cerrar captura"><img alt=""></button></dialog>
+<script src="juegos.js"></script>
+<script src="web.js"></script>
+</body>
+</html>
